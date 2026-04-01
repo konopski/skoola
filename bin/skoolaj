@@ -46,10 +46,10 @@ shift $((OPTIND-1))
 first_arg="$1"
 
 if [ -z "$1" ]; then
-    echo "Skala REPL beginnend..."
-    eval "$DOTTY_ROOT/bin/skalac -repl"
+    echo "Uruchamianie Skoola REPL..."
+    eval "$DOTTY_ROOT/bin/skoolac -repl"
 elif [[ ${first_arg:0:1} == "-" ]]; then
-    eval "$DOTTY_ROOT/bin/skalac -repl $@"
+    eval "$DOTTY_ROOT/bin/skoolac -repl $@"
 else
     runMain "$@"
 fi

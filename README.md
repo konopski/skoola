@@ -1,15 +1,13 @@
-Skala
-=====
+Skoola
+======
 
-Hier ist Skala. Die nachfolgenden Anweisungen erlauben es Ihnen, Skala zu
-bekommen und zu betreiben.
+Oto Skoola - polska wersja kompilatora Scala 3.
 
-Die meisten Leute werden diesen Text nicht lesen oder verstehen und werden die
-Befehle unten blind laufen lassen, aber wenn sie sie ausführen, werden sie die
-Skala REPL starten.
+Większość osób nie przeczyta tego tekstu i ślepo uruchomi komendy poniżej,
+ale gdy to zrobią, wystartuje Skoola REPL.
 
 ```
-git clone git@github.com:propensive/skala
-cd skala
-bin/skalar
+git clone git@github.com:konopski/skoola
+cd skoola
+bin/skoolaj
 ```

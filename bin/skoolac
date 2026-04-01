@@ -40,7 +40,7 @@ dlog () {
 }
 
 die() {
-  echo "Abbrechen: $@"
+  echo "Przerwano: $@"
   exit 1
 }
 echoArgs () {
